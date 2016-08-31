@@ -9,7 +9,9 @@ https://www.zhihu.com/question/24736400
 
 psql:
 http://wenzhixin.net.cn/2014/01/12/hello_postgresql
+--远程：
 https://wiki.archlinux.org/index.php/PostgreSQL_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
+
 
 
  MySQL和PostgreSQL安装后的默认密码 2006-12-15 17:10:03
