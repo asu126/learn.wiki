@@ -28,3 +28,6 @@ PostgreSQL默认的超级管理员密码是postgres
 默认密码为空
 修改密码的方法是,用psql登入管理:psql -U postgres
 然后用这样的命令来修改密码:alter user postgres with password 'new password'
+
+
+gitlab https://gitlab.com/groups/gitlab-org
