@@ -11,7 +11,18 @@ psql:
 http://wenzhixin.net.cn/2014/01/12/hello_postgresql
 
 --远程：
+root@SZV1000168020:/var/lib/postgresql/9.3/main# locate pg_hba.conf
+/etc/postgresql/9.3/main/pg_hba.conf
+/home/git/gitlab-development-kit/postgresql/data/pg_hba.conf
+/home/git/gitlab-development-kit/support/pg_hba.conf.add
+/usr/share/postgresql/9.3/pg_hba.conf.sample
 
+root@SZV1000168020:/var/lib/postgresql/9.3/main# locate postgresql.conf
+/etc/postgresql/9.3/main/postgresql.conf
+/home/git/gitlab-development-kit/postgresql/data/postgresql.conf
+/usr/share/postgresql/9.3/postgresql.conf.sample
+
+http://blog.csdn.net/ll136078/article/details/12747403
 https://wiki.archlinux.org/index.php/PostgreSQL_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 
 
