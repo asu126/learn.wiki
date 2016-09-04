@@ -14,3 +14,6 @@ http://guides.ruby-china.org/active_record_migrations.html
 
 ### ruby gems 镜像;
 https://ruby.taobao.org/
+
+语法:
+http://ruby-doc.org/core-2.3.1/
