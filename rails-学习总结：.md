@@ -17,4 +17,4 @@ http://guides.ruby-china.org/active_record_migrations.html
 https://ruby.taobao.org/
 
 语法:
-http://ruby-doc.org/core-2.3.1/
+http://guides.ruby-china.org/
