@@ -19,3 +19,7 @@ https://ruby.taobao.org/
 
 语法:
 http://guides.ruby-china.org/
+
+
+all
+http://guides.ruby-china.org/index.html
