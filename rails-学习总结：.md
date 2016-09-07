@@ -1,5 +1,6 @@
 ### 整体了解
 http://guides.ruby-china.org/getting_started.html
+
 http://guides.rubyonrails.org/v4.2/
 
 ### models --- ApplicationRecord and ActiveRecord
