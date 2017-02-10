@@ -2,6 +2,7 @@ http://www.jianshu.com/p/1c6aa6ceeca6
 
 http://www.cnblogs.com/luojie89757/p/4540894.html
 
+http://docs.ansible.com/ansible-tower/latest/html/userguide/index.html
 ```
 手动下载需要的key，使用proxy会失败：roles/packages_ubuntu/vars/Ubuntu-14.04.yml，安装ppa:jal233/proot 
 https://www.postgresql.org/media/keys/ACCC4CF8.asc
