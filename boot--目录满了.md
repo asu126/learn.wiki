@@ -1,0 +1,3 @@
+- uname -a
+- dpkg -l 'linux-image-*' | grep '^ii'
+- sudo apt-get purge  linux-image-4.4.0-75-generic
