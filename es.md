@@ -42,3 +42,4 @@ curl -XPUT 10.184.57.168:9200/_cluster/settings -d'
 ### 集群搭建
 [1](http://www.cnblogs.com/yjf512/p/4865930.html)
 [2](http://www.jianshu.com/p/a4d236ed17c3)
+[33](https://www.elastic.co/guide/cn/elasticsearch/guide/current/administration.html)
