@@ -38,8 +38,13 @@ curl -XPUT 10.184.57.168:9200/_cluster/settings -d'
 
 ### 动态加入节点 [参考1](http://www.voidcn.com/blog/gamer_gyt/article/p-6494325.html) [参考2](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html)
 
-
 ### 集群搭建
 [1](http://www.cnblogs.com/yjf512/p/4865930.html)
 [2](http://www.jianshu.com/p/a4d236ed17c3)
 [33](https://www.elastic.co/guide/cn/elasticsearch/guide/current/administration.html)
+
+### 健康状态
+https://enginx.net/2016/11/23/%E5%9C%A8elasticsearch5%E4%B8%AD%E4%BD%BF%E7%94%A8elasticsearch-head%E6%8F%92%E4%BB%B6.html
+
+### 参数
+http://siye1982.github.io/2015/09/17/es-optimize/
