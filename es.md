@@ -1,3 +1,5 @@
+### 入门
+[1](https://es.xiaoleilu.com/050_Search/20_Query_string.html)
 ### es 集群健康检查
 curl -XGET 127.0.0.1:9200/_cluster/health?pretty
 
